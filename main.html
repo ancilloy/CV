@@ -727,7 +727,7 @@
             //Experiences
             let e_intersports = {
                 titre: "Hôte d'accueil",
-                dates: "09/2026",
+                dates: "09/2026 et 12/2026",
                 entreprise: "Intersports",
                 lieu: "Sassenage, 38",
                 descList: [
@@ -735,6 +735,13 @@
                     "Standard téléphonique",
                     "Ouverture et fermeture des portes"
                 ]
+            };
+            let e_inventaires = {
+                titre: "Inventoriste",
+                dates: "09/2026 - 11/2026",
+                entreprise: "RGIS",
+                lieu: "Gières, 38",
+                description: "Réalisation d'inventaires au sein d'une équipe dans différents magasins."
             };
             let e_serviceCivique_info = {
                 titre: "Service Civique",
@@ -772,6 +779,10 @@
             };
 
             //Loisirs
+            let l_lime = {
+                titre: "Projet de jeu vidéo",
+                desc: "création d'un jeu au sein d'une équipe multilingue d'artistes divers. Je m'occupe de l'écriture et la programmation."
+            };
             let l_modo = {
                 titre: "Modération d'un forum de discussion",
                 desc: "Contact avec les membres, résolution des problèmes techniques et des conflits, gestion du forum"
@@ -837,8 +848,8 @@
                     ordreC1: ["experiences", "competences", "formations"],
                     ordreC2: ["loisirs"],
                     formationsList: [f_master, f_licence, f_bac],
-                    experiencesList: [e_intersports, e_serviceCivique_acc],
-                    loisirsList: [l_modo, l_trad, l_strat],
+                    experiencesList: [e_intersports, e_inventaires, e_serviceCivique_acc],
+                    loisirsList: [l_lime, l_modo, l_trad, l_strat],
                     projetsList: null,
                     competences: {
                         competencesTableauListe: null,
